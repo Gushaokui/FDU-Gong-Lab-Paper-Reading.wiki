@@ -17,3 +17,5 @@ Marco Tulio Ribeiro, Sameer Singh, and Carlos Guestrin. "Why Should I Trust You?
 
 Takeaways
 这篇文章关注到了一个十分重要的机器学习模型中的信任问题，其提出的LIME方法是Explainable Artificial Intelligence（XAI）的一种经典且重要的方法。
+
+# Reading Logs
