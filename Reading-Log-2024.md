@@ -47,6 +47,27 @@ Takeaways
 
 2、实验部分设计了对前文论点进行印证的实验内容。
 
+## 2024.05.28 Choe M, Kim S, Yoo J, et al. Classification of edge-dependent labels of nodes in hypergraphs. KDD'23
+
+介绍人：谷少奎
+
+主要内容
+
+这篇文章提出了边依赖节点标签的分类问题。这个问题适用于超图结构，因为在超图中，同一个节点（如作者或化学物质）在不同的超边（如论文或化学反应）中可能扮演不同的角色。这种特性在普通图结构中难以表达。这个新的分类问题可以作为测试超图神经网络性能的一个有效的基准任务。为了解决这个问题，研究团队设计了一个名为WHATsNet（Within-Hyperedge Attention Transformer Network）的超图神经网络。这个模型利用一个名为WithinATT的注意力机制，能够根据节点在超边中的相对重要性（通过位置编码表示）来动态地调整节点的嵌入表示。这样模型可以精确地捕捉节点在不同超边中的不同表现。
+
+在六个真实世界的超图数据集上，WHATsNet在边依赖节点标签分类任务中显著并且一致地超过了十个竞争对手。WHATsNet在排名聚合、节点聚类和产品退货预测等多个应用场景中展示了其有效性。这些应用表明了边依赖节点属性在各种任务中的实用价值。
+
+问题讨论
+
+1.可以更换不同的特征聚合器进行节点特征的提取。
+
+2.位置编码特征是根据全局的节点中心性在特定的超边下得到的。
+
+Takeaways
+
+1.提出的节点类比依赖超边是一个关键的问题，值得深入探究。
+
+2.提出的模型较为新颖，实验结论证明了模型的有效性，值得借鉴。
 ## 2024.06.04
 Ming Zhou, Dan Zhang, Yuandong Wang, Yangli-Ao Geng, and Jie Tang. Detecting Social Bot on the Fly using Contrastive Learning. CIKM'23
 
