@@ -47,7 +47,8 @@ Takeaways
 
 2、实验部分设计了对前文论点进行印证的实验内容。
 
-## 2024.05.28 Choe M, Kim S, Yoo J, et al. Classification of edge-dependent labels of nodes in hypergraphs. KDD'23
+## 2024.05.28 
+Choe M, Kim S, Yoo J, et al. Classification of edge-dependent labels of nodes in hypergraphs. KDD'23
 
 介绍人：谷少奎
 
