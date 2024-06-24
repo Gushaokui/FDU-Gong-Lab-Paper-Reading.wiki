@@ -96,6 +96,35 @@ Takeaways
 
 3、本工作用了非常充分的推特用户特征，包括少见的 listed count，这是推特平台中记录用户感兴趣的用户数量。
 
+## 2024.06.11
+
+E. Arin and M. Kutlu, "Deep Learning Based Social Bot Detection on Twitter," in IEEE Transactions on Information Forensics and Security, vol. 18, pp. 1763-1772, 2023
+
+介绍人：曹馨予
+
+主要内容：
+
+为了应对社交机器人越来越成功地创造出类似人类信息的情况，本文提出需要更先进的解决方案来检测它们。本文提出了一种新颖的深度学习架构，利用三个长短期记忆（LSTM）模型和一个全连接层来捕捉人类和机器人的复杂社交媒体活动。第一层LSTMTC：对每个账户发布的推文内容进行处理，且每条推文的输出都与该推文的元数据连接在一起。即，对每个账户生成一个新的时间序列。第二层LSTMT：将LSTMTC的输出作为第二层的输入进行处理。第三层LSTMAD：将账户描述作为其输入。最后，将 LSTMT 和 LSTMAD 的输出与账户元数据连接起来，然后输入到全连接层，以获得机器人分类标签。
+
+由于本文的架构涉及在不同层级连接的多个组件，针对训练不平衡的问题（LSTMTC梯度更新比其他层频繁），本文提出三种训练策略：（1在所有epoch中训练框架的所有部分；(2) 训练所有部分，直到在验证集中达到最佳性能，在剩余的epoch中，冻结LSTMTC的参数，继续训练框架的其他部分；(3) 先训练整个模型一个 epoch，然后在下一个 epoch 冻结 LSTMTC 的参数。
+
+本文选用四个数据集并用其构建出一个混合数据集共五个数据集以及三个baseline method验证模型性能。实验考虑了超参数对模型性能的影响、三个不同的训练策略、消融实验、模型与baseline method的性能对比这几个方面。实验证明本文提出的模型效果优于选用的三个baseline method。
+
+
+问题讨论：
+
+1. 本文注意到了模型训练不平衡的问题，于是提出三种不同的训练策略，并将其作为贡献。但实验证明模型训练不平衡并不会对模型性能有大的影响。
+
+2. 本文选用的数据集较为老旧。
+
+Takeaways
+
+1. 本文利用一个较为简单的模型，也解决了bot detction的问题。
+
+2. 本文关于Account Metadata和Tweet Metadata 的字段较为完整，可借鉴。
+
+
+
 ## 2024.06.18
 Yang Gao, Hongli Zhang, and Xiangzhan Yu. Higher-Order Community Detection: On Information Degeneration and Its Elimination. TON'23
 
