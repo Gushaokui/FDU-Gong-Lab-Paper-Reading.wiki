@@ -1,3 +1,0 @@
-# Information Maximizaiton
-
-# Hypergraph Classification
