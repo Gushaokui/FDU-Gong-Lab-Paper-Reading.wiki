@@ -9,7 +9,7 @@
 8.	Nature Reviews Psychology https://www.nature.com/nrpsychol/  
 9.	Nature Sustainability https://www.nature.com/natsustain/ 
 10.	Nature Computational Science https://www.nature.com/natcomputsci
-11.	Nature Reviews Physics Nature Reviews Physics  
+11.	Nature Reviews Physics https://www.nature.com/natrevphys/ 
 12.	Nature Communications   https://www.nature.com/ncomms/
 
 
