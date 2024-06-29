@@ -1,3 +1,22 @@
+#Recommendation List of 12 Nature Research Journals
+1.	Nature Cities https://www.nature.com/natcities/
+2.	Nature Mental Health  https://www.nature.com/natmentalhealth/
+3.	Nature Human Behaviour  https://www.nature.com/nathumbehav/
+4.	Nature Machine Intelligence https://www.nature.com/natmachintell/ 
+5.	Nature Methods  https://www.nature.com/nmeth/
+6.	Nature Reviews Electrical Engineering https://www.nature.com/natrevelectreng/ 
+7.	Nature Reviews Methods Primers https://www.nature.com/nrmp/ 
+8.	Nature Reviews Psychology https://www.nature.com/nrpsychol/  
+9.	Nature Sustainability https://www.nature.com/natsustain/ 
+10.	Nature Computational Science https://www.nature.com/natcomputsci
+11.	Nature Reviews Physics Nature Reviews Physics  
+12.	Nature Communications   https://www.nature.com/ncomms/
+
+
+
+
+
+
 # Social Influence 
 * Aral, S., & Dhillon, P. S. (2018). Social influence maximization under empirical influence models. Nature human behaviour, 2(6), 375–382. https://doi.org/10.1038/s41562-018-0346-z
 
