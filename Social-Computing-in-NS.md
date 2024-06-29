@@ -1,4 +1,4 @@
-#Recommendation List of 12 Nature Research Journals
+# Recommendation List of 12 Nature Research Journals
 1.	Nature Cities https://www.nature.com/natcities/
 2.	Nature Mental Health  https://www.nature.com/natmentalhealth/
 3.	Nature Human Behaviour  https://www.nature.com/nathumbehav/
