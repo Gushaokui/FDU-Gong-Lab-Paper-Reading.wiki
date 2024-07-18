@@ -178,7 +178,7 @@ Takeaways
 
 2. 随机游走的数学推导撰写方法是条例严谨，值得借鉴。
 
-##2024.07.16
+## 2024.07.16
 Xu T, Goossen G, Cevahir H K, et al. Deep entity classification: Abusive account detection for online social networks.{USENIX} Security 21.
 
 介绍人：刘柯兵
