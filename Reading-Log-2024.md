@@ -209,10 +209,10 @@ Zhang, Zeyang, et al. Dynamic heterogeneous graph attention neural architecture 
 主要内容
 - 问题背景：动态异构图（Dynamic Heterogeneous Graphs）在现实世界中非常普遍，如社交网络、电子商务网络等，它们包含节点和边的类型以及随时间变化的图结构。现有的动态异构图神经网络（DHGNNs）是手工设计的，无法适应多样化的场景。
 - DHGAS方法：作者提出了DHGAS，这是一种自动化设计DHGNN架构的方法。它包括：
-统一的动态异构图注意力框架（DHGA）：允许每个节点同时关注其异构和动态的邻居。
-定位空间（Localization Space）：确定注意力应当应用的位置。
-参数化空间（Parameterization Space）：确定如何参数化注意力函数。
-多阶段可微搜索算法：为了高效探索可能庞大且复杂的搜索空间，作者设计了一种多阶段可微搜索算法。
+- 统一的动态异构图注意力框架（DHGA）：允许每个节点同时关注其异构和动态的邻居。
+- 定位空间（Localization Space）：确定注意力应当应用的位置。
+- 参数化空间（Parameterization Space）：确定如何参数化注意力函数。
+- 多阶段可微搜索算法：为了高效探索可能庞大且复杂的搜索空间，作者设计了一种多阶段可微搜索算法。
 
 实验：在多个真实世界的动态异构图数据集上进行了广泛的实验，验证了DHGAS在链接预测、节点分类和节点回归任务上的有效性。
 
