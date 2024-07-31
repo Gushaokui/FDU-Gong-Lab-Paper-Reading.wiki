@@ -203,7 +203,9 @@ Xu T, Goossen G, Cevahir H K, et al. Deep entity classification: Abusive account
 DEC系统通过利用社交网络结构和多阶段多任务学习框架，有效地提高了对滥用账户的检测能力，减少了滥用账户的数量，展示了在大规模社交网络中应用机器学习技术的潜力和效果。
 
 ## 2024.07.30
+
 Zhang, Zeyang, et al. Dynamic heterogeneous graph attention neural architecture search. AAAI'23
+
 介绍人：殷勇杰
 
 主要内容
