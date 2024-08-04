@@ -21,3 +21,5 @@
 * {Aral_NHB'18} Aral, S., & Dhillon, P. S. (2018). Social influence maximization under empirical influence models. Nature human behaviour, 2(6), 375–382. https://doi.org/10.1038/s41562-018-0346-z
 
 * {Notarmuzi_NC'22} Notarmuzi, D., Castellano, C., Flammini, A. et al. Universality, criticality and complexity of information propagation in social media. Nat Commun 13, 1308 (2022). https://doi.org/10.1038/s41467-022-28964-8
+
+* {Pagan_NC'21} Pagan, N., Mei, W., Li, C. et al. A meritocratic network formation model for the rise of social media influencers. Nat Commun 12, 6865 (2021). https://doi.org/10.1038/s41467-021-27089-8
