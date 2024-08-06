@@ -232,7 +232,7 @@ DHGAS是首个针对动态异构图的神经架构搜索方法，能够自动发
 作者提出的搜索空间和搜索算法有效地平衡了模型的复杂性和表达能力，同时考虑了性能和计算资源的权衡。
 
 
-## 2024.07.30
+## 2024.08.06
 
 Tang, X., Liao, D., Huang, W., Xu, J., Zhu, L., & Shen, M. Fully Exploiting Cascade Graphs for Real-time Forwarding Prediction. AAAI'21
 
