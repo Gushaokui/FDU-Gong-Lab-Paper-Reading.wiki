@@ -255,3 +255,12 @@ Takeaway
 Hans W. A. Hanley and Zakir Durumeric. Machine-Made Media: Monitoring the Mobilization of Machine-Generated Articles on Misinformation and Mainstream News Websites. ICWSM'24
 
 介绍人：殷勇杰
+
+主要内容:
+随着LLMs的快速发展，在线新闻网站~(Online News Media, ONM)上LLMs生成文章越来越多。另外，LLMs能快速生成虚假文章，这对信息安全等提出挑战。然而，现在缺少对ONM中机器生成文章的大规模调研与分析，这正是本文的工作.
+
+本文提供到本工作收集了2022.01 - 2023.05 的在线新闻媒体中的新闻数据并提供了一个全面且综合地调研, 发现ONM上：
+
+(1).机器生成文本在大规模的增加; 
+
+(2).因为可信ONM上提前使用LLMs不可信社交媒体中的机器生成文本数量在2022年初
