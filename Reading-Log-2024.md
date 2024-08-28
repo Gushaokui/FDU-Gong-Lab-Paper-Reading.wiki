@@ -250,7 +250,7 @@ Takeaway
 1、启发式的采样方法
 2、实验中对两个模块的分别验证与分析很有借鉴意义
 
-## 2024.08.27
+## 2024.08.28
 
 Hans W. A. Hanley and Zakir Durumeric. Machine-Made Media: Monitoring the Mobilization of Machine-Generated Articles on Misinformation and Mainstream News Websites. ICWSM'24
 
