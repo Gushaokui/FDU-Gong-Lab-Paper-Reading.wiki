@@ -27,4 +27,4 @@
 
 * {Pagan_NC'21} Pagan, N., Mei, W., Li, C. et al. A meritocratic network formation model for the rise of social media influencers. Nat Commun 12, 6865 (2021). https://doi.org/10.1038/s41467-021-27089-8 `Proposing a new network formation model as a methodology to study information spreading problem`
 
-* {West_PNAS_N'21} Robert West, Jure Leskovec and Christopher Potts. Postmortem memory of public figures in news and social media. 
+* {West_PNAS_N'21} Robert West, Jure Leskovec and Christopher Potts. Postmortem memory of public figures in news and social media. Proceedings of the National Academy of Science, 118 (38)(2021). https://www.pnas.org/doi/abs/10.1073/pnas.2106152118
