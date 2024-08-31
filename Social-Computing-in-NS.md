@@ -29,4 +29,4 @@
 
 * {West_PNAS'21} Robert West, Jure Leskovec and Christopher Potts. Postmortem memory of public figures in news and social media. Proceedings of the National Academy of Science, 118 (38)(2021). https://www.pnas.org/doi/abs/10.1073/pnas.2106152118 `to expand knowledge scope`
 
-* {Ghasemiana_PNAS'24} Amir Ghasemiana and Nicholas A. Christakis. The structure and function of antagonistic ties in village social networks. Proceedings of the National Academy of Science, 121 (26)(2024). https://doi.org/10.1073/pnas.2401257121
+* {Ghasemiana_PNAS'24} Amir Ghasemiana and Nicholas A. Christakis. The structure and function of antagonistic ties in village social networks. Proceedings of the National Academy of Science, 121 (26)(2024). https://doi.org/10.1073/pnas.2401257121 `study information spreading using complex network analysis methodology **from negative perspective**`
