@@ -11,6 +11,8 @@
 10.	Nature Computational Science https://www.nature.com/natcomputsci
 11.	Nature Reviews Physics https://www.nature.com/natrevphys/ 
 12.	Nature Communications   https://www.nature.com/ncomms/
+=====================================================
+13.     PNAS Nexus  https://academic.oup.com/pnasnexus
 
 
 
@@ -23,3 +25,5 @@
 * {Notarmuzi_NC'22} Notarmuzi, D., Castellano, C., Flammini, A. et al. Universality, criticality and complexity of information propagation in social media. Nat Commun 13, 1308 (2022). https://doi.org/10.1038/s41467-022-28964-8
 
 * {Pagan_NC'21} Pagan, N., Mei, W., Li, C. et al. A meritocratic network formation model for the rise of social media influencers. Nat Commun 12, 6865 (2021). https://doi.org/10.1038/s41467-021-27089-8 `Proposing a new network formation model as a methodology to study information spreading problem`
+
+* {West_PNAS_N'21} Robert West, Jure Leskovec and Christopher Potts. Postmortem memory of public figures in news and social media. 
