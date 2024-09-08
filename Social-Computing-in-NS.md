@@ -11,7 +11,7 @@
 10.	Nature Computational Science https://www.nature.com/natcomputsci
 11.	Nature Reviews Physics https://www.nature.com/natrevphys/ 
 12.	Nature Communications   https://www.nature.com/ncomms/
-     ------------------------------------------------------------
+================================================================
 13.     PNAS Nexus  https://academic.oup.com/pnasnexus
 
 14.     Scientometrics  https://link.springer.com/journal/11192
