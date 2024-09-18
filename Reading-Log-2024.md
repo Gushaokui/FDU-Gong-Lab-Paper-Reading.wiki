@@ -321,7 +321,7 @@ Takeaway:
 
 - 对bot特征演进和human/bot特征分布的分析是很好的insight和启发
 
-## 2024.09.03
+## 2024.09.10
 
 Salamanos N, Leonidou P, Laoutaris N, et al. HyperGraphDis: Leveraging Hypergraphs for Contextual and Social-Based Disinformation Detection[C]//Proceedings of the International AAAI Conference on Web and Social Media. 2024, 18: 1381-1394.
 
