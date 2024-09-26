@@ -456,3 +456,21 @@ Salamanos N, Leonidou P, Laoutaris N, et al. HyperGraphDis: Leveraging Hypergrap
 Takeaway:
 
 - 它提供了一种可扩展的解决方案，用于分析从政治事件到公共卫生危机等各种背景下的虚假信息，利用超图的独特属性更有效地模拟社交媒体互动。
+
+## 2024.09.24
+
+Liang Xiao, Qi Zhang, Chongyang Shi, et al. 2024. MSynFD: Multi-hop Syntax Aware Fake News Detection. WWW'24
+
+主要内容:
+本文使用句法结构进行虚假新闻检测。因为 1.基于社交要素或图片的方法可能因为要素缺失而导致性能不好 2.纯粹因为语义的方法会对word trick的虚假新闻产生歧义，所以作者提出了基于句法结构的方法。
+本文使用 BERT 生成 word embedding；本文针对依存树构造 multi-hop 子图，并基于注意力机制进行特征聚合。
+同时，这篇文章使用一个额外的loss来消除关键词的歧视问题
+在实验方面，这篇文章考虑了九个baselines以及消融实验，充分证明了自己方法的优越性。
+
+问题讨论：
+1. 这篇文章仅通过消融实验来证明句法结构是高效的。
+2. 这篇文章的multi-hop子图中将不同深度的节点视作同一深度，忽略了深度信息。
+
+Takeaway:
+1. 本文使用了门控系统来选择和过滤噪声，值得学习
+2. 本文使用module替换来验证自己的信息聚合模块是有效的
