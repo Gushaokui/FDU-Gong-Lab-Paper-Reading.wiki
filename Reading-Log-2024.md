@@ -461,6 +461,8 @@ Takeaway:
 
 Liang Xiao, Qi Zhang, Chongyang Shi, et al. 2024. MSynFD: Multi-hop Syntax Aware Fake News Detection. WWW'24
 
+介绍人：殷勇杰
+
 主要内容:
 本文使用句法结构进行虚假新闻检测。因为 1.基于社交要素或图片的方法可能因为要素缺失而导致性能不好 2.纯粹因为语义的方法会对word trick的虚假新闻产生歧义，所以作者提出了基于句法结构的方法。
 本文使用 BERT 生成 word embedding；本文针对依存树构造 multi-hop 子图，并基于注意力机制进行特征聚合。
