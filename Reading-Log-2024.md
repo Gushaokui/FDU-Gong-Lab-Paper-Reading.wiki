@@ -648,6 +648,30 @@ Takeaways：
 
 本文对通过研究位置嵌入和结构嵌入的关系，揭示了嵌入之间的本质联系，为设计更高效的网络嵌入模型奠定了理论基础。通过连接位置嵌入和结构嵌入，PaCEr提出了一种能够处理同质和异质图节点分类任务的通用框架，具有较高的应用价值和扩展潜力。
 
+## 2024.12.04
+
+Yuchen Zhang, Xiaoxiao Ma, Jia Wu, Jian Yang, and Hao Fan. "Heterogeneous Subgraph Transformer for Fake News Detection." WWW'24
+
+汇报人：殷勇杰
+
+主要内容：
+
+虚假新闻检测是一个经典问题并在近几年得到广泛关注。虚假新闻检测工作主要有两个方面：1. 以内容为主 2. 以信息传播图结构为主。后者因为对数据需求严苛，很难在只有文本的数据中得到有效的实施。而以前以内容为主的工作因为没有严苛考虑新闻、实体和主题的关系容易被精心编制的虚假新闻所蒙骗。为此，本文提出了一个异构子图Transformer架构来检测虚假新闻。
+
+图中异构点定义为：新闻、实体、主题 三种异构节点；图中异构边定义为：新闻、实体、主题之间不同的边。
+
+本文通过随机游走和重启制度来将新闻周围的子图结构抽样为序列，并且输入给Transformer来进行信息提取。本文对Transformer架构没有新颖的修改。
+
+问题讨论：
+
+- 本文之所以要进行随机游走抽样，是因为要把图状的结构信息序列化，并且还要得到更真实的位置排序
+
+Takeaways：
+
+故事编排和随机游走的设计很巧妙
+
+
+
 ## 2024.12.11 
 
 Xiaolong Chen, Yifan Song, and Jing Tang.  Link Recommendation to Augment Influence Diffusion with Provable Guarantees. WWW '24
