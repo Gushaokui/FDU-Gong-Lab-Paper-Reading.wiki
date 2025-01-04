@@ -768,3 +768,31 @@ Anwar M S, Schoenebeck G, Dhillon P S. Filter Bubble or Homogenization? Disentan
 • 传统算法减少了过滤泡沫，但主要是通过降低用户间多样性而没有显著改善用户内多样性。
 • 新算法显示出同时解决用户间和用户内多样性的潜力。
 2. 该框架表明，过滤泡沫和同质化并不是简单的权衡，而是可以独立管理的。
+
+## 2025.1.4
+Yiming Zhu, Zhizhuo Yin, Gareth Tyson, Ehsan-Ul Haq, Lik-Hang Lee, and Pan Hui. 2024. APT-Pipe: A Prompt-Tuning Tool for Social Data Annotation using ChatGPT. In Proceedings of the ACM Web Conference 2024 (WWW '24).
+
+汇报人： 郭佳萍
+
+主要内容：
+
+文章研究的问题是，如何借助大语言模型提高对social computing文本数据的标注效率。其中重点关注Prompt-Tuning部分，试图通过提高提示词质量达到更好的标注效果。作者提出了APT-pipe，一个提示词自动调优管道，目的是针对任一给定数据集，能自动找到最合适的提示词。
+
+APT-pipe由3个步骤构成：
+- 步骤1：初始化提示词，将原始数据格式化为自定义的prompt格式，这里作者为
+- 步骤2：使用Few-shot方法优化prompt。Few-shot prompt和zero-shot prompt二者的区别在于few-shot会在prompt中注入一小部分与待分类文本内容相似样例（包含分类结果），而zero-shot不含样例。作者使用OpenAI的text-embedding-ada-002模型完成text embedding，再计算cosine similarity评估文本相似性。
+- 步骤3：在prompt中加入其他NLP指标的组合（如sentiment、emotion、topic和 toxic)，为了减少指标组合的搜索空间，文章先针对每一个指标训练一个XGBoost分类器，即输入为原始文本、已保留指标、待测试指标、人工标签及步骤2中GPT得到的标签，用来预测ChatGPT生成的标签是否与原始的人类注释标签相同。然后所有分类器得到的F1-score排序，首先取排名最高的指标加入prompt，在另一部分测试集上测试大模型识别结果，若F1-score有提升，保留该指标，重复XGBoost分类器训练及指标选取部分，直到F1-score不再增长。
+
+实验：作者在文本分类、立场检测、AI写作识别三个任务的12个公开数据集上完成了实验，F1-score平均提高了7.01%。其中在AI写作识别任务上表现最好。
+
+问题讨论：
+- 为什么添加NLP metric作为prompt的一部分可以提高大模型识别准确性？
+- 用到的数据集都来源于社交网络吗？
+- NLP metric如何度量？
+
+takeaways：
+prompt工程的几种模板可作为后续参考；学习了两种prompt-tuning方法；
+sentiment-使用预训练模型XLM-T度量；
+emotion-使用Emotion English DistilRoBERTa-base模型来度量（DistilRoBERTa - base 模型基础上针对情感分析（English 指用于英语文本）进行定制的模型）。它使用一个七维向量来表示文本的情感。这个七维向量涵盖了埃克曼（Ekman）提出的六种基本情绪（快乐、悲伤、愤怒、恐惧、厌恶、惊讶）和一个中性类别
+topic-针对每个文本所在数据集训练一个BERTopic模型，根据该模型推断其topic；
+toxic-使用Google Perspective API来度量；
