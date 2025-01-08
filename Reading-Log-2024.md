@@ -769,6 +769,27 @@ Anwar M S, Schoenebeck G, Dhillon P S. Filter Bubble or Homogenization? Disentan
 • 新算法显示出同时解决用户间和用户内多样性的潜力。
 2. 该框架表明，过滤泡沫和同质化并不是简单的权衡，而是可以独立管理的。
 
+## 2024.12.25
+Yuxia Wu, Yuan Fang, and Lizi Liao. 2024. On the Feasibility of Simple Transformer for Dynamic Graph Modeling. In Proceedings of the ACM Web Conference 2024 (WWW '24).
+
+汇报人： 卢小艺
+
+主要内容：
+
+这篇文章主要研究了动态图建模问题，这是理解复杂网络结构（如社交网络和推荐系统）中动态变化的重要工具。现有的大多数方法主要关注结构依赖及其时间变化，但通常忽略了细节化的时间因素，或者在处理长期依赖时存在不足。此外，许多解决方案在捕捉动态演化时采用了复杂的模块设计，使得过程更加繁琐。
+
+为了解决这些问题，本文利用Transformer的自注意力机制（以其擅长处理序列建模中的长距离依赖而著称），提出了一种简单的Transformer模型，称为SimpleDyG，专门用于动态图建模。与传统方法不同，SimpleDyG并没有引入复杂的模块，而是将动态图建模重新定义为序列建模问题，并引入了一种新的时间对齐技术。这种技术不仅能够捕捉动态图中的固有时间演化模式，还简化了其建模过程。
+
+为了验证SimpleDyG的有效性，作者在四个来自不同领域的真实世界数据集上进行了广泛的实验。结果表明，尽管设计简单，SimpleDyG在性能上仍然能与一系列先进的动态图建模方法竞争，展示了其高效性和实用性。
+
+问题讨论：
+- 有效性的主要影响因素
+- temporal token的必要性
+
+takeaways：
+- 每个节点的时序ego-graph
+- temporal token的扩展性
+
 ## 2025.1.4
 Yiming Zhu, Zhizhuo Yin, Gareth Tyson, Ehsan-Ul Haq, Lik-Hang Lee, and Pan Hui. 2024. APT-Pipe: A Prompt-Tuning Tool for Social Data Annotation using ChatGPT. In Proceedings of the ACM Web Conference 2024 (WWW '24).
 
