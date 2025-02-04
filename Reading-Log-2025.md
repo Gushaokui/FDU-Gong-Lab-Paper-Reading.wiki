@@ -1,4 +1,4 @@
-## 2025.1.2
+## 2025.01.02
 Yiming Zhu, Zhizhuo Yin, Gareth Tyson, Ehsan-Ul Haq, Lik-Hang Lee, and Pan Hui. 2024. APT-Pipe: A Prompt-Tuning Tool for Social Data Annotation using ChatGPT. In Proceedings of the ACM Web Conference 2024 (WWW '24).
 
 汇报人： 郭佳萍
