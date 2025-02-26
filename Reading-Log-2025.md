@@ -93,6 +93,36 @@ Takeaways：
 
 了解联邦学习知识图谱的训练方法与攻击思路
 
+## 2025.02.05
+Hao Liu, Jiarui Feng, Lecheng Kong, Dacheng Tao, Yixin Chen, and Muhan Zhang. 2024. Graph Contrastive Learning Meets Graph Meta Learning: A Unified Method for Few-shot Node Tasks. In Proceedings of the ACM Web Conference 2024 (WWW '24).
+
+汇报人：卢小艺
+
+主要内容：
+
+作者提出了COLA框架，COLA的核心思想是结合对比学习（CL）和元学习的优势，通过构建无标签的元任务来处理少样本节点分类任务。在框架中，数据通过三种增强视图（即三种不同的图增强操作）来生成查询节点、查找嵌入（Lookup Embedding）和支持嵌入（Support Embedding）。查询节点通过增强后的图得到其嵌入，而支持节点的选取则基于这些增强视图之间的相似度进行匹配，从而生成一个稳定且语义一致的支持集。
+
+为了防止模型崩溃，COLA引入了动量GNN（Momentum GNN）作为查询节点和支持节点的嵌入生成器。与训练的GNN不同，动量GNN保持了过去的历史信息，从而为支持集提供更稳定、持续的嵌入。通过这种方式，COLA可以在训练过程中逐渐提高查询节点与支持节点之间的语义相似度，而不会因初始嵌入不良而导致模型退化。
+
+数据集与设置：
+作者在七个标准数据集上进行了广泛的实验，分别是：Cora、CiteSeer、Amazon-Computer、CoraFull、Coauthor-CS、ogbn-arxiv 和 Roman-empire。Cora、CiteSeer、Amazon-Computer、Coauthor-CS、CoraFull 和 ogbn-arxiv 是常用的同质图（homophilous graph）数据集，而 Roman-empire 是一个异质图（heterophilous graph）数据集。每个数据集中的类被随机分为三个子集：Ctrain（训练集）、Cval（验证集）和 Ctest（测试集）。
+
+实验结果：
+在不同的数据集上，COLA通过使用所有节点和增强数据的策略，在各项任务中都表现出优越的性能。与传统的元学习方法相比，COLA的绝对准确率提高了至少11.18%，在一些任务中最高提升达到了20.56%。特别是对于图对比学习方法（如SUGRL），COLA在每个任务中都实现了最大8.09%的相对准确率提升。这些结果证明了COLA能够有效利用所有节点信息，并且通过增强数据来构建更加稳健的元任务。
+
+消融实验：
+作者还进行了消融实验，验证了COLA中各个组件的作用。实验表明，使用所有节点进行对比损失计算，相较于只使用部分节点，能够显著提升性能。此外，使用增强数据（如节点丢弃、边扰动等）可以帮助模型学习到更具区分性的表示，但在某些情况下，数据增强的引入也可能对性能产生负面影响，尤其是在模型本身分类能力较弱时，过度增强可能会引入噪声，反而影响学习效果。
+
+问题讨论：
+
+架构中的关键部分是对嵌入的处理。
+
+Takeaways：
+结合对比学习与元学习：利用对比学习的无监督特性提升元学习的效果，尤其是少样本学习任务中。
+无标签元任务构建：通过语义相似度构建支持集，避免了标签依赖。
+多视图增强：通过图的多视图增强提升任务的鲁棒性，从不同视角获取更多的信息，减少模型崩溃的风险。
+使用所有节点：通过在训练阶段使用所有图节点，提高模型对图信息的全面利用。
+
 ## 2025.02.12
 
 Fan Wu, Sanyam Lakhanpal, Qian Li, Kookjin Lee, Doowon Kim, Heewon Chae, and Kyounghee Hazel Kwon. 2024. Not All Asians are the Same: A Disaggregated Approach to Identifying Anti-Asian Racism in Social Media. In Proceedings of the ACM Web Conference 2024 (WWW '24).
