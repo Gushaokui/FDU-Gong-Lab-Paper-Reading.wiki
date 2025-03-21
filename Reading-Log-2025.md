@@ -175,6 +175,7 @@ Qian Chen, Zilong Wang, Jiaqi Hu, Haonan Yan, Jianying Zhou, and Xiaodong Lin. 2
 2. 实验硬件环境使用了A100以支持边缘客户端的强化学习算法(DDPG)的训练与推理，考虑到边缘设备通常受限于计算资源、存储容量和能源效率，PAGE算法在现实场景中实现起来比较困难。
 
 Takeaways：
+
 了解了联邦学习的评估方法，即：
 1. 分别选取若干传统方法和个性化方法在以下方面与PAGE做对比：
     a. 准确率和收敛速度：选择class数不同的四类数据集和对应的四个深度学习模型，对global准确率和local准确率的平均值、收敛轮数进行测试。
