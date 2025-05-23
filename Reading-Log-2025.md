@@ -196,10 +196,10 @@ Zihan Wang, Ziqi Zhao, Yougang Lyu, Zhumin Chen, Maarten de Rijke, and Zhaochun 
 ​​演示样本滥用​​：现有方法通过浅层相似性检索的演示样本质量低，误导模型推理。
 CMAS通过四个协作的智能体实现：
 
-- ​​**自注释器（Self-Annotator）​​**：利用大语言模型（LLM）从未标注语料生成自标注数据。\
-​​- **类型相关特征提取器（TRF Extractor）**​​：将NER分解为实体识别和类型相关特征（TRF）提取两个子任务，通过互信息标准生成TRF伪标签。\
-- **​​演示判别器（Demonstration Discriminator）**​​：引入自反思机制，评估演示样本对目标句子的帮助程度。\
-​​- **总体预测器（Overall Predictor）​​**：结合TRF和筛选后的演示样本，通过两阶段自一致性策略完成最终预测。\
+- ​​**自注释器（Self-Annotator）​​**：利用大语言模型（LLM）从未标注语料生成自标注数据。\\
+​​- **类型相关特征提取器（TRF Extractor）**​​：将NER分解为实体识别和类型相关特征（TRF）提取两个子任务，通过互信息标准生成TRF伪标签。\\
+- **​​演示判别器（Demonstration Discriminator）**​​：引入自反思机制，评估演示样本对目标句子的帮助程度。\\
+​​- **总体预测器（Overall Predictor）​​**：结合TRF和筛选后的演示样本，通过两阶段自一致性策略完成最终预测。\\
 
 实验表明，CMAS在六个基准数据集（包括领域特定和通用领域）上显著优于现有方法，并在少样本场景和不同LLM主干模型中表现出强鲁棒性。
 
