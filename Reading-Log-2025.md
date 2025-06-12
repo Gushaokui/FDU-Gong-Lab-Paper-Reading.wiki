@@ -324,6 +324,72 @@ Q2.​​GNR的解决方案​​：
 为新闻平台提供“事件摘要”功能，生成符合用户兴趣的定制化内容，提升阅读效率。
 验证了LLM在推荐任务中融合生成与推理能力的潜力，为多模态推荐提供新思路。
 
+## 2025.05.14
+
+Jiang, Zhenhao, et al. "Pre-train and Fine-tune: Recommenders as Large Models
+
+汇报人：郭佳萍
+
+### 主要内容
+
+本文提出了 DreamLLM，一种用于多模态大语言模型（MLLMs）的统一对齐框架，旨在实现\*\*跨模态对齐（Cross-modal Alignment）**与**任务对齐（Task Alignment）\*\*的协同优化。现有方法通常将这两类对齐解耦处理，导致性能受限。DreamLLM 通过设计一个“梦想阶段（dreaming phase）”引导模型生成高质量的多模态指令数据，并结合真实数据进行训练，从而提升模型的泛化能力、理解能力与多模态推理能力。
+
+
+### 方法论
+
+DreamLLM 框架由以下几个核心组成：
+
+1. 跨模态对齐模块（Cross-modal Alignment）：
+   利用预训练图像编码器（如CLIP）与语言编码器构建图文对齐基础，通过共享空间或注意力机制进行语义匹配。
+
+2. 任务对齐模块（Task Alignment）：
+   将多模态任务（如VQA、图像字幕生成、多轮对话）统一建模为指令跟随任务，使用语言模型统一输出风格。
+
+3. 梦想阶段（Dreaming Phase）：
+   基于小样本标注或用户示例，模型自我生成符合任务风格和语义一致性的多模态指令-响应对。生成过程包括：
+
+   * 标签转换（Label Transition）：从粗略标签生成精细目标；
+   * 语言重写（Linguistic Rewriting）：提升指令自然性与复杂性；
+   * 多样性增强（Diversity Augmentation）：提高任务与表达多样性。
+
+4. 联合训练策略：
+   将梦想数据与真实标注数据联合用于训练，结合两种对齐方式形成协同监督信号。
+
+### 实验设计
+
+* 数据集与任务覆盖：
+
+  * 图像字幕（COCO Captions）
+  * 多轮图文对话（MMDialog、MMBench）
+  * 视觉问答（VQAv2、GQA）
+  * 多模态指令理解（LLaVA-Bench、SeedBench）
+
+* 模型架构：
+  采用 Vicuna-7B 作为语言模型，结合 CLIP 作为图像编码器，视觉对齐模块基于注意力桥（attention bridge）构建。
+
+* 对比方法：
+
+  * Flamingo, MiniGPT-4, LLaVA, mPLUG-Owl, Kosmos-2 等。
+
+* 评估方式：
+
+  * 自动化指标（BLEU, CIDEr, Acc）；
+  * 基准测试排名（如MMBench）；
+  * GPT-4评审与人类主观评价。
+
+### 结论
+
+DreamLLM 在多个任务与评测基准上超越现有多模态大模型：
+
+* 在MMBench与MM-Vet等高质量评测中取得领先得分；
+* 梦想数据显著提升模型的泛化能力与指令响应一致性；
+* 展现出更强的多模态理解、多轮对话和细粒度推理能力；
+* 框架具备较强的可扩展性，可与现有LLMs和多模态任务无缝集成。
+
+DreamLLM 展示了构建统一对齐范式的重要性，证明了自监督梦想机制在多模态对齐中的巨大潜力。
+
+
+
 ## 2025.05.21
 
 Zihan Wang, Ziqi Zhao, Yougang Lyu, Zhumin Chen, Maarten de Rijke, and Zhaochun Ren. A Cooperative Multi-Agent Framework for Zero-Shot Named Entity Recognition. WWW'25
