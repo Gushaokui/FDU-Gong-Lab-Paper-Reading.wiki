@@ -371,6 +371,7 @@ Q2. CMAS的通用性如何？​
 
 ## 2025.05.29
 Jiazhen Hu, et al. Hypergraph-based Zero-shot Multi-modal Product Attribute Value Extraction
+
 汇报人： 谷少奎
 
 主要内容
