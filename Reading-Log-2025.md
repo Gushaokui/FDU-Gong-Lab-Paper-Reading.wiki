@@ -74,6 +74,7 @@ Yu W, Yang J, Yang D. Robust Link Prediction over Noisy Hyper-Relational Knowled
 本文提出 NYLON（Noise-resistant hYper-reLatiONal link prediction），一种面向噪声超关系知识图谱（Hyper-relational Knowledge Graphs, HR-KGs）的鲁棒链接预测方法。NYLON通过结合主动学习和众包标注，解决了在真实场景中知识图谱存在高噪声且结构复杂的问题，尤其是传统三元组方法在面对HR-KGs时效果不佳的局限。论文的关键创新点是引入元素级置信度（element-wise confidence），配合事实级置信度（fact-wise confidence），通过“最小置信原则”高效筛选和标注信息，从而提升模型在噪声环境下的表现。
 
 方法论
+
 NYLON方法包含三个核心模块：
 1. Hyper-Relational Link Predictor：基于自注意力结构（类似于GRAN），引入可学习的边偏置，构建超关系事实编码器。采用掩码机制进行训练，并通过置信度对每条样本的损失进行加权，以实现鲁棒预测。
 2. Cross-Grained Confidence Evaluator：预测元素级和事实级置信度，两个置信度通过“最小置信原则”连接。该模块共享link predictor中的编码器，并在小规模人工标注数据上训练，以提升泛化能力。
@@ -83,6 +84,7 @@ NYLON方法包含三个核心模块：
    * 伪标签生成与数据增强：采用embedding空间相似性生成伪正例与负例，保持人工标注比例的一致性。
 
 实验设计
+
 * 数据集：在JF17K、WikiPeople 和 WD50K三个真实HR-KG数据集上进行评估。引入不同比例（2%-100%）的噪声以测试鲁棒性。
 * 对比方法：
   * 不考虑噪声的超关系预测方法（如GRAN、StarE）；
@@ -96,6 +98,7 @@ NYLON方法包含三个核心模块：
   * 去除共享编码器（noSE）、不使用不确定性采样（noUS）、不使用高效标注机制（noEEL）。
 
 结论
+
 NYLON在三项任务中均显著优于现有方法：
 在链接预测任务中，相比最优baseline提高 2.42%-10.93%；
 在错误检测任务中，相比最优baseline提高 3.46%-10.65%；
@@ -349,10 +352,12 @@ Jiazhen Hu, et al. Hypergraph-based Zero-shot Multi-modal Product Attribute Valu
 汇报人： 谷少奎
 
 主要内容
+
 本文提出一种基于超图传播的零样本学习（ZSL）方法，称为 **Hyper-ZSL**，旨在缓解现有方法中过于依赖类别嵌入（如属性或文本标签）的问题。该方法创新性地构建了一个类别级的超图（hypergraph），使得可以在类之间通过高阶结构关系传播实例分布信息。通过引入类间的结构先验信息，Hyper-ZSL增强了对未见类分布的估计能力，有效提升了ZSL任务中对未见类的识别精度。
 
 
 方法论
+
 Hyper-ZSL 主要包含以下核心模块：
 1. 超图构建（Hypergraph Construction）：
    每个节点代表一个类别，通过类别嵌入之间的相似性构建超边，每条超边连接多个语义相近的类别，从而捕捉高阶结构关系。
@@ -363,6 +368,7 @@ Hyper-ZSL 主要包含以下核心模块：
 最终，该方法将传播后的类别分布与测试样本进行匹配，实现零样本分类。
 
 实验设计
+
 * 数据集：
   采用四个主流ZSL数据集：AwA2、CUB、SUN 和 aPY，用于评估在标准ZSL和广义ZSL（GZSL）两种设定下的性能。
 * 对比方法：
@@ -374,6 +380,7 @@ Hyper-ZSL 主要包含以下核心模块：
   检验超图结构（与普通图的对比）、传播模块与回归模块的独立贡献。
 
 结论
+
 Hyper-ZSL 在多个数据集上显著优于现有ZSL方法，尤其在GZSL设定下展现出更好的泛化能力：
 * 在 AwA2 和 CUB 上，相比最优baseline分别提升了 6.2% 和 5.4% 的H值；
 * 超图结构对未见类分布建模提供了更强的表示能力；
