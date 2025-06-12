@@ -64,6 +64,43 @@ Takeaway:
 - 进一步优化双曲空间与神经网络的结合，减少因切空间近似（tangent space approximation）导致的几何失真。
 
 
+## 2025.01.15
+Yu W, Yang J, Yang D. Robust Link Prediction over Noisy Hyper-Relational Knowledge Graphs via Active Learning
+
+汇报人： 谷少奎
+
+主要内容
+
+本文提出 NYLON（Noise-resistant hYper-reLatiONal link prediction），一种面向噪声超关系知识图谱（Hyper-relational Knowledge Graphs, HR-KGs）的鲁棒链接预测方法。NYLON通过结合主动学习和众包标注，解决了在真实场景中知识图谱存在高噪声且结构复杂的问题，尤其是传统三元组方法在面对HR-KGs时效果不佳的局限。论文的关键创新点是引入元素级置信度（element-wise confidence），配合事实级置信度（fact-wise confidence），通过“最小置信原则”高效筛选和标注信息，从而提升模型在噪声环境下的表现。
+
+方法论
+NYLON方法包含三个核心模块：
+1. Hyper-Relational Link Predictor：基于自注意力结构（类似于GRAN），引入可学习的边偏置，构建超关系事实编码器。采用掩码机制进行训练，并通过置信度对每条样本的损失进行加权，以实现鲁棒预测。
+2. Cross-Grained Confidence Evaluator：预测元素级和事实级置信度，两个置信度通过“最小置信原则”连接。该模块共享link predictor中的编码器，并在小规模人工标注数据上训练，以提升泛化能力。
+3. Effort-Efficient Active Labeler：
+   * 使用不确定性采样（uncertainty sampling）方法选择待标注的事实；
+   * 引导人工标注按element-wise confidence升序检查元素，一旦发现错误元素便终止，减少工作量；
+   * 伪标签生成与数据增强：采用embedding空间相似性生成伪正例与负例，保持人工标注比例的一致性。
+
+实验设计
+* 数据集：在JF17K、WikiPeople 和 WD50K三个真实HR-KG数据集上进行评估。引入不同比例（2%-100%）的噪声以测试鲁棒性。
+* 对比方法：
+  * 不考虑噪声的超关系预测方法（如GRAN、StarE）；
+  * 针对三元组噪声的鲁棒方法（如CKRL、KGTtm）；
+  * 主动众包学习方法（如NYLON-FT、NYLON-DWM）。
+* 任务设置：
+
+  * 链接预测：预测缺失实体或关系，评估指标为MRR、Hits\@1；
+  * 错误检测：识别是否为噪声事实，评估指标为accuracy（fact-wise 和 element-wise）。
+* 消融实验：
+  * 去除共享编码器（noSE）、不使用不确定性采样（noUS）、不使用高效标注机制（noEEL）。
+
+结论
+NYLON在三项任务中均显著优于现有方法：
+在链接预测任务中，相比最优baseline提高 2.42%-10.93%；
+在错误检测任务中，相比最优baseline提高 3.46%-10.65%；
+元素级置信度有效降低了人工标注成本，NYLON在相同标注预算下达到了更高的性能-效率折中；
+消融实验进一步验证了共享编码器、不确定性采样和高效标注机制对性能的关键贡献。
 
 ## 2025.01.22
 Zhou E, Guo S, Ma Z, et al. Poisoning Attack on Federated Knowledge Graph Embedding. WWW'24
@@ -182,6 +219,43 @@ Takeaways：
     b. 鲁棒性：构造包含不同程度数量偏斜（quantity-skewed）和标签偏斜（label-skewed）数据分布，对PAGE完成测试。 
 2. 消融实验：控制DDPG计算的参数（学习率、训练轮数、客户端权重），令其只计算其中1个或2个，将其收敛速度与PAGE算法(完整参数)做对比，证明PAGE算法的有效性。
 
+## 2025.04.02
+Jiazhen Hu, et al. Hypergraph-based Zero-shot Multi-modal Product Attribute Value Extraction
+
+汇报人： 谷少奎
+
+主要内容
+
+本文提出一种新颖的自我发现（Self-Discovery）范式，用于提高大语言模型（LLMs）对对齐目标的理解与执行能力。作者指出，现有对齐方法（如RLHF）依赖于人类偏好，可能难以使模型真正理解对齐目标本身。为此，本文引入一个“自我发现阶段”，模型通过反思性的prompt生成关于对齐目标的多个自然语言描述，然后在强化学习阶段（如DPO）中使用这些描述作为辅助输入，从而提升模型行为的一致性与目标契合度。
+
+方法论
+整体方法分为两个阶段：
+1. 自我发现阶段（Self-Discovery Phase）：
+   使用多种prompt模板，引导语言模型生成对齐目标的自然语言描述。这些描述（称为“discoveries”）表示模型对人类偏好或指令的理解，并可进行质量筛选与聚合。
+2. 强化学习阶段（RL Phase）：
+   在DPO（Direct Preference Optimization）中将discoveries嵌入为额外的输入上下文，引导模型在训练中更好地执行这些目标，从而提升对齐效果。整个流程可以与现有的监督微调（SFT）和偏好训练流程兼容，并且对数据和计算成本要求较低。
+
+实验设计
+* 数据集与任务：
+  * Super-NaturalInstructions (SNI)：测试模型在指令跟随方面的泛化能力。
+  * Helpful and Harmless (HH-RLHF)：测试模型在复杂、多维度偏好上的对齐能力。
+* 实验设置：
+  * 模型：主要基于LLaMA系列（如LLaMA-2-7B）。
+  * 比较方法：原始SFT、标准DPO、使用随机文本的DPO、Self-Discovery+DPO（核心方法）。
+  * 评估方式：使用GPT-4作为裁判进行pairwise比较，并辅以人工评估。
+* 消融实验：
+  * 探讨discoveries数量、采样策略、prompt模板质量对最终性能的影响；
+  * 分析“自发现”生成内容的多样性与质量。
+
+结论
+实验结果表明，加入自我发现机制能显著提升LLMs的对齐性能，优于传统DPO和其他baseline方法：
+* 在SNI上，Self-Discovery+DPO方法比原始DPO提升6-10%的胜率；
+* 在HH-RLHF上，也显示出更强的可靠性和泛化能力；
+* 发现内容具有一定通用性，可以迁移至不同任务或模型；
+* 方法简单高效，不依赖额外监督数据，容易与现有训练流程整合。
+
+论文强调，语言模型通过自我反思生成的目标理解文本，可以作为对齐过程中的有益信号，推动其从“行为对齐”迈向“目标理解”。
+
 ## 2025.04.23
 
 Gao, Shen, et al. "Generative news recommendation."  WWW'24
@@ -269,3 +343,39 @@ Q2. CMAS的通用性如何？​
 
 扩展至开放域NER任务，支持动态实体类型发现。
 探索多轮交互式提示设计，进一步提升错误修正能力。
+
+## 2025.05.29
+Jiazhen Hu, et al. Hypergraph-based Zero-shot Multi-modal Product Attribute Value Extraction
+汇报人： 谷少奎
+
+主要内容
+本文提出一种基于超图传播的零样本学习（ZSL）方法，称为 **Hyper-ZSL**，旨在缓解现有方法中过于依赖类别嵌入（如属性或文本标签）的问题。该方法创新性地构建了一个类别级的超图（hypergraph），使得可以在类之间通过高阶结构关系传播实例分布信息。通过引入类间的结构先验信息，Hyper-ZSL增强了对未见类分布的估计能力，有效提升了ZSL任务中对未见类的识别精度。
+
+
+方法论
+Hyper-ZSL 主要包含以下核心模块：
+1. 超图构建（Hypergraph Construction）：
+   每个节点代表一个类别，通过类别嵌入之间的相似性构建超边，每条超边连接多个语义相近的类别，从而捕捉高阶结构关系。
+2. 分布传播（Distribution Propagation）：
+   在超图上进行实例分布的传播，即已知的见类的样本分布通过超图结构被传递到未见类，从而估计这些未见类的分布。
+3. 流形保持回归（Manifold-preserving Regression）：
+   利用局部保持约束（Laplacian正则项）对传播得到的分布估计进行精化，使得估计的分布在嵌入空间中保持结构一致性。
+最终，该方法将传播后的类别分布与测试样本进行匹配，实现零样本分类。
+
+实验设计
+* 数据集：
+  采用四个主流ZSL数据集：AwA2、CUB、SUN 和 aPY，用于评估在标准ZSL和广义ZSL（GZSL）两种设定下的性能。
+* 对比方法：
+  与多种主流ZSL方法进行对比，如 DeViSE, ALE, SAE, ESZSL, GCNZ, SP, GAZSL 等。
+* 评估指标：
+  * ZSL设定下的 Top-1 Accuracy；
+  * GZSL设定下的 Harmonic Mean、Seen Accuracy 和 Unseen Accuracy。
+* 消融实验：
+  检验超图结构（与普通图的对比）、传播模块与回归模块的独立贡献。
+
+结论
+Hyper-ZSL 在多个数据集上显著优于现有ZSL方法，尤其在GZSL设定下展现出更好的泛化能力：
+* 在 AwA2 和 CUB 上，相比最优baseline分别提升了 6.2% 和 5.4% 的H值；
+* 超图结构对未见类分布建模提供了更强的表示能力；
+* 方法具有良好的扩展性，可兼容其他视觉-语义嵌入框架；
+* 结果表明类间高阶语义结构的建模对零样本学习至关重要。
