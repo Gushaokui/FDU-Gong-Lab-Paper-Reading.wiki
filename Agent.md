@@ -19,9 +19,8 @@
 
 # Application of Multi-Agent Framework
 
-
-
-
+`Abbasiantaeb, Zahra, et al. "Let the llms talk: Simulating human-to-human conversational qa via zero-shot llm-to-llm interactions." Proceedings of the 17th ACM International Conference on Web Search and Data Mining. 2024.`
+本文提出了一个零样本的LLM-to-LLM模拟框架，用于模拟人类之间的对话式问答交互，解决传统对话式问答（CQA）系统中人工标注数据耗时、不一致且难以规模化的问题。
 
 
 
