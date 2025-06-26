@@ -3,6 +3,9 @@
 `Wang X, Wei J, Schuurmans D, et al. Self-Consistency Improves Chain of Thought Reasoning in Language Models. ICLR'22`[[Slides]](https://iclr.cc/media/iclr-2023/Slides/11718.pdf)
 该论文提出使用"自我一致性"方法来替换链式思维提示中使用的贪心方法。在思维链步骤中，采样多种结果并保持多数一致的结果作为最终结果。
 
+`Dong, Qingxiu, et al. "A Survey on In-context Learning." EMNLP'24`[[Paper]](https://aclanthology.org/2024.emnlp-main.64.pdf)
+上下文学习综述
+
 # Multi-Agent Framework
 
 `Du, Yilun, et al. "Improving factuality and reasoning in language models through multiagent debate." ICML'23`
