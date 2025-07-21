@@ -3,10 +3,10 @@
 `Park J S, O'Brien J, Cai C J, et al. "Generative agents: Interactive simulacra of human behavior." UIST'23.`[[Paper]](https://dl.acm.org/doi/pdf/10.1145/3586183.3606763)
 斯坦福小镇，通过大型语言模型来模拟人类行为，创造出在交互应用中具有可信度的人类行为模拟，会记忆、存储、检索、传播，接收其他智能体的信号改变当下决策
 
-`Wang X, Wei J, Schuurmans D, et al. Self-Consistency Improves Chain of Thought Reasoning in Language Models. ICLR'22`[[Slides]](https://iclr.cc/media/iclr-2023/Slides/11718.pdf)
+`Wang X, Wei J, Schuurmans D, et al. Self-Consistency Improves Chain of Thought Reasoning in Language Models. ICLR'22`[[Slides]](https://iclr.cc/media/iclr-2023/Slides/11718.pdf)[[Paper]](https://openreview.net/pdf?id=1PL1NIMMrw)
 该论文提出使用"自我一致性"方法来替换链式思维提示中使用的贪心方法。在思维链步骤中，采样多种结果并保持多数一致的结果作为最终结果。
 
-# 利用有限个大模型多智能体进行角色扮演，进行场景营造
+# 有限个大模型多智能体角色扮演
 
 ## 生成相应领域的数据集
 
